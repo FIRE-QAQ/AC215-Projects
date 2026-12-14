@@ -5,6 +5,7 @@ description: "AI researchers increasingly promote their own work on social media
 author:
   - name: Casval Wan
     github: Chiver
+    linkedin: zipiaowan
   - name: Chloe Yu
     github: chloeeyuu
     linkedin: chloekefanyu
